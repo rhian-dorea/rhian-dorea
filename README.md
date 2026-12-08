@@ -25,7 +25,7 @@ Tenho interesse especial em arquitetura de software, bancos de dados relacionais
 | Área | Competências |
 | --- | --- |
 | Desenvolvimento de software | Aplicações web e desktop, APIs REST, arquitetura modular e regras de negócio |
-| Automação | Coleta, processamento e validação de dados, integração de sistemas e automação de tarefas |
+| Automação | Coleta, processamento e validação de dados, integração de sistemas e automação de tarefas com Selenium e Playwright |
 | Bancos de dados | SQL, modelagem relacional, PostgreSQL, SQLite, migrações e controle de acesso |
 | Engenharia de dados | Pipelines de coleta, transformação e integração de informações |
 | Ciência de Dados | Análise exploratória, preparação de dados, feature engineering e modelos preditivos |
@@ -94,6 +94,7 @@ Sistema desktop para gestão de estoque, vendas, caixa e transferências, em fas
 **Automação, versionamento e entrega**
 
 ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
