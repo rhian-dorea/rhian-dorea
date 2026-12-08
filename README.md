@@ -2,9 +2,9 @@
 
 # Olá, eu sou o Rhian Dorea 👋
 
-### Desenvolvedor de Software • Automação • Ciência de Dados
+### Desenvolvedor de Software | Automação | Dados e Business Intelligence
 
-Transformo processos manuais e dados dispersos em soluções que ajudam equipes a trabalhar com mais eficiência e tomar decisões com mais clareza.
+Desenvolvo soluções que integram tecnologia, dados e regras de negócio para automatizar processos, melhorar a eficiência operacional e apoiar decisões.
 
 </div>
 
@@ -14,7 +14,7 @@ Transformo processos manuais e dados dispersos em soluções que ajudam equipes 
 
 Atuo com **desenvolvimento de software, automação, análise de dados e construção de indicadores**, com experiência em operações de telecomunicações.
 
-Gosto de entender a regra de negócio antes de escrever o código. Meu foco é construir soluções confiáveis, organizadas e úteis para quem realmente vai utilizá-las.
+Minha abordagem combina engenharia de software, compreensão dos processos de negócio e qualidade dos dados, com foco em soluções confiáveis, de fácil manutenção e alinhadas às necessidades dos usuários.
 
 No dia a dia, trabalho conectando sistemas, planilhas, APIs, bancos de dados e dashboards para reduzir tarefas manuais, estruturar informações e facilitar o acompanhamento de resultados.
 
@@ -23,6 +23,7 @@ No dia a dia, trabalho conectando sistemas, planilhas, APIs, bancos de dados e d
 - **Desenvolvimento de software:** aplicações desktop, ferramentas web, APIs, bots e soluções internas voltadas a necessidades reais de operação.
 - **Automação de processos:** rotinas em Python para coleta, tratamento, validação e envio de informações, além de interações com sistemas web.
 - **Pipelines de dados:** integração entre e-mail, APIs, planilhas, bancos de dados e serviços em nuvem.
+- **Bancos de dados e SQL:** modelagem relacional, consultas, integração de dados, validação de registros e controle de acesso em PostgreSQL, SQLite e Supabase.
 - **Ciência de Dados e Machine Learning:** exploração e preparação de bases, feature engineering, treinamento e avaliação de modelos preditivos.
 - **Business Intelligence:** modelagem de dados, criação de indicadores e desenvolvimento de dashboards em Power BI.
 
@@ -31,6 +32,13 @@ No dia a dia, trabalho conectando sistemas, planilhas, APIs, bancos de dados e d
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
@@ -44,9 +52,11 @@ No dia a dia, trabalho conectando sistemas, planilhas, APIs, bancos de dados e d
 
 </div>
 
-**Também trabalho com:** SQL, Plotly, Matplotlib, Seaborn, Excel, Google Sheets, APIs REST, Joblib, Jupyter Notebook, bots no Telegram, pytest e deploy de serviços.
+**Também trabalho com:** Plotly, Matplotlib, Seaborn, Excel, Google Sheets, APIs REST, Joblib, Jupyter Notebook, bots no Telegram, pytest e deploy de serviços.
 
 ## Projetos em destaque
+
+- **Sistema de Gestão de Jornada e Escalas de Trabalho** — aplicação web para planejamento de escalas, gestão de equipes, configuração de jornadas e acompanhamento de descansos semanais remunerados (DSR). Inclui geração de escalas, validação de regras de negócio, importação e exportação de planilhas, autenticação, permissões por perfil e auditoria de alterações. Desenvolvido com HTML, CSS, JavaScript, SQL, PostgreSQL e Supabase. Sujeito à validação das regras aplicáveis e de suas configurações. O ambiente corporativo não é divulgado neste portfólio.
 
 - **[Airbnb Price Prediction](https://github.com/rhian-dorea/airbnb-price-prediction)** — projeto de Ciência de Dados e Machine Learning para análise e previsão de preços de imóveis do Airbnb. Inclui tratamento e transformação dos dados, comparação de modelos de regressão, análise de importância das features e aplicação interativa em Streamlit.
 
@@ -63,6 +73,7 @@ No dia a dia, trabalho conectando sistemas, planilhas, APIs, bancos de dados e d
 | Área | Exemplos do meu trabalho |
 | --- | --- |
 | Desenvolvimento e automação | Aplicações internas, automação de tarefas repetitivas, integrações e ferramentas de apoio à operação. |
+| Bancos de dados e SQL | Modelagem relacional, consultas, integração de dados, migrações e controle de acesso. |
 | Ciência de Dados | Preparação de dados, análise exploratória, feature engineering, Machine Learning e desenvolvimento de modelos preditivos. |
 | Operações de telecom | Automações para extração de dados, cadastros e acompanhamento de atividades operacionais. |
 | BI e indicadores | Modelagem de dados e dashboards para estoque, produtividade, SLA, banco de horas e horas extras. |
